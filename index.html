@@ -1,0 +1,290 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Electronics Store — premium elektronika do'koni">
+  <title>ELECTRONICS STORE | Premium Tech</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./responsive.css">
+</head>
+<body>
+
+  <div class="loader" id="loader">
+    <div class="loader-logo">E<span>.</span></div>
+    <div class="loader-bar"></div>
+    <p>Preparing your experience...</p>
+  </div>
+
+  <header class="header" id="header">
+    <div class="topbar">
+      <p>⚡ Premium texnika olamiga xush kelibsiz!</p>
+      <p>Yetkazib berish: O‘zbekiston bo‘ylab</p>
+    </div>
+
+    <nav class="navbar container">
+      <a href="#home" class="logo">ELECTRO<span>NIC</span></a>
+
+      <button class="hamburger" id="hamburger" aria-label="Menyuni ochish">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#categories">Categories</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="searchToggle" aria-label="Qidirish">⌕</button>
+        <button class="icon-btn" id="themeToggle" aria-label="Theme">☾</button>
+        <button class="icon-btn" id="profileBtn" aria-label="Profil">♙</button>
+        <button class="icon-btn cart-icon" id="cartBtn" aria-label="Savat">
+          🛒 <span id="cartCount">0</span>
+        </button>
+      </div>
+    </nav>
+
+    <div class="search-panel" id="searchPanel">
+      <input type="search" id="searchInput" placeholder="Mahsulot nomini yozing...">
+      <button id="searchSubmit" class="primary-btn">Qidirish</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">NEXT GENERATION TECHNOLOGY</span>
+          <h1>Technology<br>Meets <span>Innovation.</span></h1>
+          <p>Hayotingizni o‘zgartiradigan zamonaviy texnologiyalar. Eng yangi elektronika mahsulotlarini biz bilan kashf eting.</p>
+          <div class="hero-buttons">
+            <a href="#products" class="primary-btn">Shop Now ↗</a>
+            <a href="#categories" class="secondary-btn">Explore Products</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>1000+</strong><small>Happy customers</small></div>
+            <div><strong>500+</strong><small>Products</small></div>
+            <div><strong>24/7</strong><small>Support</small></div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-circle"></div>
+          <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=1000&q=85" alt="Premium smartphone">
+          <div class="floating-card">
+            <span>NEW COLLECTION</span>
+            <strong>Discover the future.</strong>
+            <small>Premium technology</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="categories section" id="categories">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="eyebrow">EXPLORE</span><h2>Shop by Category</h2></div>
+          <a href="#products" class="text-link">All products ↗</a>
+        </div>
+        <div class="category-grid" id="categoryGrid">
+          <button class="category-card" data-category="Smartphones"><span>📱</span><strong>Smartphones</strong></button>
+          <button class="category-card" data-category="Laptops"><span>💻</span><strong>Laptops</strong></button>
+          <button class="category-card" data-category="Audio"><span>🎧</span><strong>Audio</strong></button>
+          <button class="category-card" data-category="Smartwatches"><span>⌚</span><strong>Smartwatches</strong></button>
+          <button class="category-card" data-category="Gaming"><span>🎮</span><strong>Gaming</strong></button>
+          <button class="category-card" data-category="TV"><span>📺</span><strong>Televisions</strong></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="showcase section">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="eyebrow">HANDPICKED FOR YOU</span><h2>Featured Collection</h2></div>
+          <div class="slider-controls">
+            <button id="prevSlide" aria-label="Oldingi">←</button>
+            <button id="nextSlide" aria-label="Keyingi">→</button>
+          </div>
+        </div>
+
+        <div class="showcase-window">
+          <div class="showcase-track" id="showcaseTrack">
+            <article class="showcase-slide">
+              <div class="slide-text">
+                <span>01 / SMARTPHONE</span>
+                <h3>Power in<br>your hands.</h3>
+                <p>Yangi avlod smartfonlari bilan tanishing.</p>
+                <button class="primary-btn slide-shop" data-product="1">Shop Now ↗</button>
+              </div>
+              <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=800&q=85" alt="Smartphone">
+            </article>
+            <article class="showcase-slide">
+              <div class="slide-text">
+                <span>02 / LAPTOP</span>
+                <h3>Work beyond<br>limits.</h3>
+                <p>Professional ish va ijod uchun.</p>
+                <button class="primary-btn slide-shop" data-product="4">Shop Now ↗</button>
+              </div>
+              <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=800&q=85" alt="Laptop">
+            </article>
+            <article class="showcase-slide">
+              <div class="slide-text">
+                <span>03 / GAMING</span>
+                <h3>Enter the<br>game world.</h3>
+                <p>Gaming tajribangizni yangi darajaga olib chiqing.</p>
+                <button class="primary-btn slide-shop" data-product="9">Shop Now ↗</button>
+              </div>
+              <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=800&q=85" alt="Gaming setup">
+            </article>
+          </div>
+        </div>
+        <div class="slider-dots" id="sliderDots"></div>
+      </div>
+    </section>
+
+    <section class="products section" id="products">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="eyebrow">OUR STORE</span><h2>Popular Products</h2><p>Eng yaxshi texnologiyalar bir joyda.</p></div>
+          <span class="product-total" id="productTotal">12+ PRODUCTS</span>
+        </div>
+
+        <div class="filter-bar">
+          <input type="search" id="productSearch" placeholder="🔍 Mahsulot qidirish...">
+          <select id="categoryFilter">
+            <option value="all">Barcha kategoriyalar</option>
+            <option value="Smartphones">Smartphones</option>
+            <option value="Laptops">Laptops</option>
+            <option value="Computers">Computers</option>
+            <option value="Tablets">Tablets</option>
+            <option value="TV">TV</option>
+            <option value="Smartwatches">Smartwatches</option>
+            <option value="Audio">Audio</option>
+            <option value="Cameras">Cameras</option>
+            <option value="Appliances">Appliances</option>
+            <option value="Gaming">Gaming</option>
+          </select>
+          <select id="sortFilter">
+            <option value="default">Saralash</option>
+            <option value="low">Avval arzonlari</option>
+            <option value="high">Avval qimmatlari</option>
+            <option value="rating">Reyting bo‘yicha</option>
+          </select>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+        <p class="empty-results" id="emptyResults" hidden>Hech qanday mahsulot topilmadi.</p>
+      </div>
+    </section>
+
+    <section class="promo section">
+      <div class="container promo-inner">
+        <div>
+          <span class="eyebrow">LIMITED OFFER</span>
+          <h2>Upgrade your<br>digital lifestyle.</h2>
+          <p>O‘zingiz uchun eng yaxshi texnologiyani tanlang.</p>
+          <a href="#products" class="primary-btn">Discover More ↗</a>
+        </div>
+        <div class="promo-symbol">E<span>.</span></div>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container about-grid">
+        <div class="about-image">
+          <img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=900&q=85" alt="Electronics store">
+        </div>
+        <div>
+          <span class="eyebrow">WHO WE ARE</span>
+          <h2>Technology for<br>a better tomorrow.</h2>
+          <p>ELECTRONICS STORE — zamonaviy elektronika mahsulotlarini qulay va ishonchli xarid qilish uchun yaratilgan onlayn platforma.</p>
+          <div class="about-points">
+            <p>✓ Sifatli mahsulotlar</p>
+            <p>✓ Qulay xarid tajribasi</p>
+            <p>✓ Mijozlarga yordam xizmati</p>
+            <p>✓ Keng mahsulot tanlovi</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <span class="eyebrow">GET IN TOUCH</span>
+          <h2>Let's talk<br>technology.</h2>
+          <p>Savollaringiz bo‘lsa, bizga xabar yuboring.</p>
+          <p>☎ +998 91 610 00 00</p>
+          <p>✉ support@electronics.uz</p>
+        </div>
+        <form id="contactForm" class="contact-form">
+          <input type="text" id="contactName" placeholder="Ismingiz" required>
+          <input type="email" id="contactEmail" placeholder="Email manzilingiz" required>
+          <textarea id="contactMessage" placeholder="Xabaringiz..." required></textarea>
+          <button type="submit" class="primary-btn">Xabar yuborish ↗</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div><a href="#home" class="logo">ELECTRO<span>NIC</span></a><p>Technology meets innovation.</p></div>
+      <div><h4>Quick Links</h4><a href="#home">Home</a><a href="#products">Products</a><a href="#about">About</a></div>
+      <div><h4>Categories</h4><a href="#categories">Smartphones</a><a href="#categories">Laptops</a><a href="#categories">Gaming</a></div>
+      <div><h4>Contact</h4><p>+998 91 610 00 00</p><p>support@electronics.uz</p></div>
+    </div>
+    <div class="footer-bottom">© 2026 ELECTRONICS STORE. All rights reserved.</div>
+  </footer>
+
+  <button id="scrollTop" class="scroll-top" aria-label="Yuqoriga">↑</button>
+
+  <!-- Cart drawer -->
+  <div class="overlay" id="cartOverlay"></div>
+  <aside class="drawer" id="cartDrawer">
+    <div class="drawer-header"><h2>Your Cart</h2><button class="close-btn" id="closeCart">✕</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="cart-total"><span>Jami:</span><strong id="cartTotal">0 so‘m</strong></div>
+      <button class="primary-btn checkout-btn" id="checkoutBtn">Checkout →</button>
+    </div>
+  </aside>
+
+  <!-- Profile modal -->
+  <div class="modal-overlay" id="profileModal">
+    <div class="modal profile-modal">
+      <button class="close-btn modal-close" data-close="profileModal">✕</button>
+      <div id="profileContent"></div>
+    </div>
+  </div>
+
+  <!-- Product modal -->
+  <div class="modal-overlay" id="productModal">
+    <div class="modal product-modal">
+      <button class="close-btn modal-close" data-close="productModal">✕</button>
+      <div id="productModalContent"></div>
+    </div>
+  </div>
+
+  <!-- Wishlist modal -->
+  <div class="modal-overlay" id="wishlistModal">
+    <div class="modal wishlist-modal">
+      <button class="close-btn modal-close" data-close="wishlistModal">✕</button>
+      <h2>My Wishlist ♡</h2>
+      <div id="wishlistContent"></div>
+    </div>
+  </div>
+
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
